@@ -39,3 +39,6 @@ MIT
 - https://x.com/banana0720_/status/2135335384997560512
 - https://x.com/banana0720_/status/2135335683741122712
 - https://x.com/banana0720_/status/2135335987517759530
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261221-2000/bunana-can/boost-x-20261222/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261221-2000/bunana-can/boost-x-20261222/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
